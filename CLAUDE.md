@@ -135,6 +135,8 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
 - Social: post mensile identico IG/FB preparato da me e pubblicato dall'utente via Meta Business Suite
   (non accedere mai agli account). Attività programmata «Post mensile Exotique & Estetique» il 1° del
   mese alle 8:37 (Europe/Rome). Primo post (19/11/2026): annuncio del sito online, foto della sala.
+  Grafiche social: `exotique-estetique/scripts/social/black-friday.mjs` (HTML→JPG 1080x1350 con
+  Playwright, font incorporati in base64; output in `consegna/social/`). Sconti sempre da confermare.
 - Trattamenti: niente foto (tolte su richiesta sia su PC sia su smartphone); elenco a tutta larghezza.
 - La skill `design-taste-frontend` non è più installata (è nel cestino delle skill): se serve,
   chiedere all'utente di reinstallarla.
