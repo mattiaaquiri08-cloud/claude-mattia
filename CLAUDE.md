@@ -137,6 +137,8 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
   mese alle 8:37 (Europe/Rome). Primo post (19/11/2026): annuncio del sito online, foto della sala.
   Grafiche social: `exotique-estetique/scripts/social/black-friday.mjs` e `laser.mjs` (HTML→JPG 1080x1350 con
   Playwright, font incorporati in base64; output in `consegna/social/`). Sconti sempre da confermare.
+  Carosello unico di dicembre `black-friday-laser-1..7.jpg` (5 promo BF + 2 slide laser): lo crea
+  `black-friday.mjs`, che richiama `laser.mjs --carosello`.
 - Trattamenti: niente foto (tolte su richiesta sia su PC sia su smartphone); elenco a tutta larghezza.
 - La skill `design-taste-frontend` non è più installata (è nel cestino delle skill): se serve,
   chiedere all'utente di reinstallarla.

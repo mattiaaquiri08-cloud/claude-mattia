@@ -23,7 +23,10 @@ const slides = [
   { word: 'Glow', promo: 'BB Glow\npacchetto 3 sedute', before: 240, after: 199 },
   { word: 'Corpo', promo: 'Massaggio Exotique\n50 minuti', before: 95, after: 75 },
   { word: 'Mani', promo: 'Semipermanente mani\n+ pedicure estetico', before: 63, after: 49 },
+  { word: 'Laser', promo: 'Laser a diodo\n3 zone a scelta', before: 44.7, after: 35 },
 ]
+// Il carosello continua con le 2 slide di laser.mjs (come funziona, Naomi): pallini totali
+const TOTAL = slides.length + 2
 
 /* Fiocco rosa cipria disegnato in SVG, con ombre ad acquerello */
 const bow = `
@@ -46,7 +49,7 @@ const bow = `
   <rect x="186" y="134" width="20" height="10" rx="5" fill="#f6d9d3" opacity=".7"/>
 </svg>`
 
-const euro = (n) => n.toLocaleString('it-IT')
+const euro = (n) => n.toLocaleString('it-IT', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2 })
 
 const page = (s, i) => `<!doctype html><html lang="it"><head><meta charset="utf-8"><style>
 @font-face{font-family:DM;src:${font(`${fonts}/dm-serif-display-latin-400-normal.woff2`)}}
@@ -82,7 +85,7 @@ body{width:1080px;height:1350px;background:#1c1311;color:#f4ece5;font-family:Gei
 <p class="bf"><b>BLACK</b><b>FRIDAY</b></p>
 <div class="promo"><p class="t"><small>Promo ${i + 1} · ${periodo}</small>${s.promo}</p>
 <p class="price"><s>${euro(s.before)} €</s><strong>${euro(s.after)}<i> €</i></strong></p></div>
-<div class="dots">${slides.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>
+<div class="dots">${Array.from({ length: TOTAL }, (_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>
 <p class="foot"><span>exotiqueestetique.com</span><span>WhatsApp 388 090 3695</span></p>
 </body></html>`
 
@@ -92,7 +95,9 @@ const tab = await ctx.newPage()
 for (const [i, s] of slides.entries()) {
   await tab.setContent(page(s, i), { waitUntil: 'load' })
   await tab.evaluate(() => document.fonts.ready)
-  await tab.screenshot({ path: `${out}/black-friday-${i + 1}.jpg`, type: 'jpeg', quality: 92 })
+  await tab.screenshot({ path: `${out}/black-friday-laser-${i + 1}.jpg`, type: 'jpeg', quality: 92 })
 }
 await browser.close()
 console.log('ok', out)
+// Slide 6-7: le stesse di laser.mjs, numerate nel carosello unico
+execSync(`node scripts/social/laser.mjs --carosello ${slides.length} ${TOTAL}`, { stdio: 'inherit' })

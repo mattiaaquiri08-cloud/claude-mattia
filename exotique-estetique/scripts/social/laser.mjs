@@ -11,6 +11,9 @@ import { pathToFileURL } from 'node:url'
 const { chromium } = await import(pathToFileURL(resolve(execSync('npm root -g').toString().trim(), 'playwright/index.mjs')).href)
 
 const out = resolve('../consegna/social')
+// Con «--carosello <inizio> <totale>» produce solo le slide 2-3 come seguito del carosello Black Friday
+const ci = process.argv.indexOf('--carosello')
+const combo = ci > 0 ? { start: Number(process.argv[ci + 1]), total: Number(process.argv[ci + 2]) } : null
 mkdirSync(out, { recursive: true })
 const b64 = (f) => readFileSync(f).toString('base64')
 const fonts = resolve('node_modules/@fontsource/dm-serif-display/files')
@@ -36,7 +39,7 @@ h1,h2{font-family:DM;font-weight:400;letter-spacing:-.02em}
 const frame = (n, body) => `<!doctype html><html lang="it"><head><meta charset="utf-8"><style>${css}</style></head><body>
 <div class="brand"><p>Exotique <span>&amp;</span> Estetique</p><small>La Storta</small></div>
 ${body}
-<div class="dots">${[0, 1, 2].map((j) => `<i class="${j === n ? 'on' : ''}"></i>`).join('')}</div>
+<div class="dots">${Array.from({ length: combo?.total ?? 3 }, (_, j) => `<i class="${j === (combo ? combo.start + n - 1 : n) ? 'on' : ''}"></i>`).join('')}</div>
 <p class="foot"><span>exotiqueestetique.com</span><span>WhatsApp 388 090 3695</span></p></body></html>`
 
 const slides = [
@@ -72,9 +75,10 @@ const slides = [
 const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' })
 const tab = await (await browser.newContext({ viewport: { width: 1080, height: 1350 } })).newPage()
 for (const [i, html] of slides.entries()) {
+  if (combo && i === 0) continue
   await tab.setContent(html, { waitUntil: 'load' })
   await tab.evaluate(() => document.fonts.ready)
-  await tab.screenshot({ path: `${out}/laser-${i + 1}.jpg`, type: 'jpeg', quality: 92 })
+  await tab.screenshot({ path: combo ? `${out}/black-friday-laser-${combo.start + i}.jpg` : `${out}/laser-${i + 1}.jpg`, type: 'jpeg', quality: 92 })
 }
 await browser.close()
 console.log('ok', out)
