@@ -115,6 +115,8 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
   Hero → Trattamenti (con «da X €» in ogni voce) → Prezzi → Il centro → resto; voce menu «Prezzi».
   Prenotazione: trattamento + giorno + orario, invio WhatsApp/email (niente backend: la conferma
   la dà Naomi). Interventi mirati, non stravolgere il progetto.
+- Laser a diodo 14,90 € è a **zona piccola** (baffetto, sottomento o ascelle), precisato il 30/11/2026:
+  `highlights.laser.unit`/`zones` in `content.ts`, anche nelle grafiche social.
 - Testi di Naomi (28/10/2026): in `content.ts` `naomiStory`, `naomiValues`, `naomiQuote` e i campi
   `intro`/`quote`/`caution` del laser. Riassunti fedeli in prima persona, senza emoji; precauzioni
   del laser sempre visibili. «Prenota una consulenza» in fondo alla sezione Naomi.

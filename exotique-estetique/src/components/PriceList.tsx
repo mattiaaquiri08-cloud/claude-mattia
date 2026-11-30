@@ -56,6 +56,7 @@ function Highlights() {
           <span className="font-display opsz-xl text-[3.5rem] leading-none tabular-nums lining-nums">{euro.format(laser.price)}</span>
           <span className="text-[0.9375rem] text-night-soft">{laser.unit}</span>
         </p>
+        <p className="mt-2 text-[0.9375rem] text-night-soft">{laser.zones}</p>
         <p className="mt-5 text-[0.9375rem] leading-relaxed text-night-ink/90">{laser.intro}</p>
         <blockquote className="font-display mt-5 border-l-2 border-lacca-glow pl-4 text-[1.25rem] italic leading-snug">
           &ldquo;{laser.quote}&rdquo;

@@ -49,7 +49,8 @@ const slides = [
     <h1 style="font-size:210px;line-height:.95;margin-top:30px">Laser<br><i class="acc">a diodo</i></h1>
     <p style="margin-top:70px;display:flex;align-items:baseline;gap:20px;font-family:DM">
       <span style="font-size:190px;line-height:1;font-variant-numeric:lining-nums">14,90 €</span>
-      <span style="font-family:Geist;font-size:40px;color:#cdbbb0">a zona</span></p>
+      <span style="font-family:Geist;font-size:40px;color:#cdbbb0">a zona piccola</span></p>
+    <p style="margin-top:18px;font-size:36px;color:#e7dbd2">Baffetto, sottomento o ascelle</p>
     <div style="margin-top:60px"><span class="chip">Prima prova gratuita</span><span class="chip">Sconto 20% junior</span></div>
   </div>`),
   frame(1, `

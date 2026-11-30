@@ -23,7 +23,7 @@ const slides = [
   { word: 'Glow', promo: 'BB Glow\npacchetto 3 sedute', before: 240, after: 199 },
   { word: 'Corpo', promo: 'Massaggio Exotique\n50 minuti', before: 95, after: 75 },
   { word: 'Mani', promo: 'Semipermanente mani\n+ pedicure estetico', before: 63, after: 49 },
-  { word: 'Laser', promo: 'Laser a diodo\n3 zone a scelta', before: 44.7, after: 35 },
+  { word: 'Laser', promo: 'Laser, 3 zone piccole\nbaffetto, sottomento\no ascelle', before: 44.7, after: 35 },
 ]
 // Il carosello continua con le 2 slide di laser.mjs (come funziona, Naomi): pallini totali
 const TOTAL = slides.length + 2

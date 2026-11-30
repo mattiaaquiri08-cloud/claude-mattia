@@ -158,7 +158,7 @@ export const categories: Category[] = [
     image: insegna,
     imageAlt: "L'ingresso del centro in Via Calenzuoli, con l'insegna e la vetrina dedicata al laser a diodo.",
     services: [
-      p('Laser a diodo, a zona (offerta)', 14.9),
+      p('Laser a diodo, zona piccola: baffetto, sottomento o ascelle (offerta)', 14.9),
       p('Ceretta gamba intera e inguine', 38),
       p('Ceretta gamba intera', 30),
       p('Ceretta mezza gamba', 20),
@@ -251,7 +251,9 @@ export const highlights = {
   laser: {
     title: 'Laser a diodo',
     price: 14.9,
-    unit: 'a zona',
+    // Prezzo per zona piccola (baffetto, sottomento, ascelle): precisato dall'utente il 30/11/2026
+    unit: 'a zona piccola',
+    zones: 'Baffetto, sottomento o ascelle',
     points: ['Una prova gratuita', 'Sconto 20% per junior'],
     // Dal testo di Naomi (28/10/2026)
     intro:
