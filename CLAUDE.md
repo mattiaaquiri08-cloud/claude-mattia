@@ -141,6 +141,7 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
   Playwright, font incorporati in base64; output in `consegna/social/`). Sconti sempre da confermare.
   Carosello unico di dicembre `black-friday-laser-1..7.jpg` (5 promo BF + 2 slide laser): lo crea
   `black-friday.mjs`, che richiama `laser.mjs --carosello`.
+  Post di metà dicembre «Pronte per le feste»: `scripts/social/natale.mjs` → `natale-feste.jpg`.
   Foto profilo: `scripts/social/profilo.mjs` (3 proposte 1080x1080: monogramma E&E, nome, solo &),
   con la «&» dritta come sul sito. Scelta dell'utente (30/11/2026): monogramma E&E su cacao
   (`consegna/social/profilo-monogramma.jpg`).
