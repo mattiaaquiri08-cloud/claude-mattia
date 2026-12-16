@@ -195,6 +195,10 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
   Farlo a fine lavoro quando cambia un sito, un lead, una chiamata o un promemoria. Stato siti al 30/10: clienti certi
   OMA ed Exotique & Estetique (Naomi ha firmato il preventivo); in attesa Nanà (Giuseppe), Claudia Fulli (Dario Fulli),
   Da Mario (Valerio); Picciolo (zio) da completare; 100C e FLIPPER tolti dall'elenco.
+  Alessandro (ristorante, contatto WhatsApp "Alessandro la vigna…", conosce i genitori Francesca e Andrea; si dà del tu):
+  il 16/12 ha detto OK alla bozza gratuita, ne riparla dopo la Befana. Vuole spendere poco (il socio non vuole spendere):
+  landing page semplice con nome, menù, foto locale/piatti, link prenotazioni; ha già un dominio; viene dall'informatica.
+  Prezzo deciso dall'utente: 390 € una tantum (menù da Google Sheet, hosting gratuito, nessun canone). Nome del ristorante da confermare.
 - Lead "nascosti" per le chiamate (30/10, definizione dell'utente): NON vuol dire periferia, ma GESTIONI NUOVE/giovani
   che cercano chi gli offra questo servizio: ricerca Maps "categoria + quartiere" (`gmaps_search.py`), 12-60 recensioni,
   voto >= 4,8, nessun sito (controllare domini nome.it/.com: Reformer Hub ce l'ha, East End Tattoo "coming soon"),
