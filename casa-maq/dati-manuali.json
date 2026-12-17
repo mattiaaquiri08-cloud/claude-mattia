@@ -53,6 +53,14 @@
       "sigla": "Da Mario"
     },
     {
+      "nome": "Ristorante di Alessandro",
+      "ramo": "claude/affectionate-shannon-r9rm9w",
+      "stato": "In attesa",
+      "tono": "attesa",
+      "nota": "Il 16/12 ha detto OK alla bozza gratuita: landing semplice (menù da Google Sheet, foto, prenotazioni, ha già un dominio). Prezzo 390 € una tantum. Ne riparla dopo la Befana; nome del ristorante da confermare",
+      "sigla": "Alessandro"
+    },
+    {
       "nome": "MAQ Web Design",
       "ramo": "claude/intelligent-albattani-bti0iy",
       "stato": "Online",
@@ -70,6 +78,10 @@
     {
       "quando": "In attesa",
       "testo": "Risposte di Giuseppe (Nanà), Dario Fulli (Claudia Fulli) e Valerio (Da Mario)"
+    },
+    {
+      "quando": "Dopo la Befana",
+      "testo": "Risentire Alessandro per la bozza del ristorante (390 €, confermare il nome del locale)"
     },
     {
       "quando": "Da fissare",
