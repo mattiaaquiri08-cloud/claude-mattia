@@ -192,6 +192,9 @@ Tieni le voci brevi e concrete; aggiorna o elimina quelle superate invece di acc
   `chiamate.json` (lead da chiamare con stato: Da chiamare / Chiamato / Richiamare / Interessato / No), `aggiorna.py`
   (legge Excel + git + JSON e genera `casa.html`, non committato). Aggiornare: `python3 casa-maq/aggiorna.py`, poi Artifact
   read dell'URL e publish con `url` + `file_path` casa-maq/casa.html SENZA `capabilities` (restano quelle salvate).
+  Dal 23/12 gli strumenti Artifact/ArtifactData/ArtifactComments sono sostituiti dal server `claude-artifacts`: slug della
+  Casa `36c8af02-4d20-4262-81a8-4c43aeedab10`; get_artifact (versione) → publish_files {as index.html, path casa.html} con
+  base_version (capacità e sorveglianza restano); chat ed esiti con db_query/db_list/db_write (path `chat/<id>`).
   Farlo a fine lavoro quando cambia un sito, un lead, una chiamata o un promemoria. Stato siti al 30/10: clienti certi
   OMA ed Exotique & Estetique (Naomi ha firmato il preventivo); in attesa Nanà (Giuseppe), Claudia Fulli (Dario Fulli),
   Da Mario (Valerio); Picciolo (zio) da completare; 100C e FLIPPER tolti dall'elenco.
